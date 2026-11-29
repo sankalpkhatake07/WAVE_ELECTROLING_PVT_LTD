@@ -48,10 +48,10 @@ export default function Header() {
       }`}
     >
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20 gap-3">
+        <div className="flex items-center justify-between min-h-20 gap-2 sm:gap-3">
           {/* Left: Official Logo Emblem + Company Name */}
-          <Link href="/" className="flex items-center space-x-3 group flex-shrink-0">
-            <div className="relative h-14 w-14 flex-shrink-0 rounded-lg bg-[#081529] p-1 border border-[#0066FF]/40 dark:border-[#00D4FF]/40 shadow-sm">
+          <Link href="/" className="flex min-w-0 items-center space-x-2 sm:space-x-3 group">
+            <div className="relative h-10 w-10 sm:h-14 sm:w-14 flex-shrink-0 rounded-lg bg-[#081529] p-1 border border-[#0066FF]/40 dark:border-[#00D4FF]/40 shadow-sm">
               <Image
                 src="/logo-emblem.png"
                 alt="Wave Electroling Emblem"
@@ -60,11 +60,11 @@ export default function Header() {
                 className="object-contain p-0.5"
               />
             </div>
-            <div className="flex flex-col">
-              <span className="text-sm sm:text-lg font-extrabold tracking-wide text-[#081529] dark:text-white border-b border-[#0066FF]/50 dark:border-[#00D4FF]/60 pb-0.5 leading-tight">
+            <div className="min-w-0">
+              <span className="block text-xs sm:text-lg font-extrabold tracking-normal sm:tracking-wide text-[#081529] dark:text-white border-b border-[#0066FF]/50 dark:border-[#00D4FF]/60 pb-0.5 leading-tight">
                 WAVE ELECTROLING PVT.LTD.
               </span>
-              <span className="text-[11px] italic text-slate-600 dark:text-slate-300 tracking-wide pt-0.5">
+              <span className="hidden sm:block text-[11px] italic text-slate-600 dark:text-slate-300 tracking-wide pt-0.5">
                 Engineering the Future Through Innovation
               </span>
             </div>
@@ -168,7 +168,7 @@ export default function Header() {
           </div>
 
           {/* Mobile / Tablet Actions */}
-          <div className="flex xl:hidden items-center space-x-2">
+          <div className="flex xl:hidden shrink-0 items-center space-x-2">
             <button
               type="button"
               onClick={toggleTheme}
