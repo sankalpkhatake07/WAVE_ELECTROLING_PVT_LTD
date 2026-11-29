@@ -217,32 +217,21 @@ export default function HomePage() {
                       <h3 className="text-sm sm:text-base font-bold text-white leading-snug mb-2.5">
                         {division.number}. {division.title}
                       </h3>
-                      <ul className="space-y-1 text-[11px] sm:text-xs text-slate-200">
-                        {division.services.slice(0, 4).map((s) => (
-                          <li key={s.id} className="flex items-start space-x-1.5">
-                            <span
-                              className={`font-bold leading-tight ${
-                                isAgri ? "text-[#22C55E]" : "text-[#00D4FF]"
-                              }`}
-                            >
-                              •
-                            </span>
-                            <span className="line-clamp-1">{s.title}</span>
-                          </li>
-                        ))}
-                      </ul>
+                      <p className="text-[11px] sm:text-xs text-slate-200 leading-relaxed line-clamp-2">
+                        {division.tagline}
+                      </p>
                     </div>
 
                     <div className="pt-3 flex justify-end">
                       <Link
-                        href={`/services/${division.slug}`}
+                        href={`/services#${division.slug}`}
                         className={`inline-flex items-center px-3.5 py-1.5 text-[11px] font-bold text-white rounded-full shadow transition-all ${
                           isAgri
                             ? "bg-[#22C55E] hover:bg-emerald-600"
                             : "bg-gradient-to-r from-[#0066FF] to-[#00A3FF] hover:from-[#0052CC] hover:to-[#0088FF]"
                         }`}
                       >
-                        <span>Learn More</span>
+                        <span>View Services</span>
                         <ArrowRight className="w-3 h-3 ml-1" />
                       </Link>
                     </div>
