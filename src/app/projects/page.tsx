@@ -13,15 +13,15 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <div className="bg-[#F5F7FA] dark:bg-[#081529] min-h-screen text-[#081529] dark:text-[#081529] dark:text-white transition-colors duration-300">
+    <div className="bg-[#F5F7FA] dark:bg-[#081529] min-h-screen text-[#081529] dark:text-[#222222] dark:text-white transition-colors duration-300">
       {/* Header */}
-      <section className="py-20 bg-white dark:bg-[#0A2D66]/45 border-b border-slate-200 dark:border-[#0066FF]/40">
+      <section className="py-20 bg-white dark:bg-[#191E34] border-b border-slate-200 dark:border-slate-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#0066FF] dark:text-[#00D4FF] uppercase tracking-wider">
+            <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#183883] dark:text-blue-400 uppercase tracking-wider">
               <span>Verified Engineering Portfolio</span>
             </div>
-            <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-[#081529] dark:text-white">
+            <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-[#222222] dark:text-white">
               Projects & Engineering Portfolio
             </h1>
             <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -40,7 +40,7 @@ export default function ProjectsPage() {
             {PROJECTS_DATA.map((proj) => (
               <div
                 key={proj.id}
-                className="bg-white dark:bg-[#0A2D66]/55 border border-slate-200 dark:border-[#0066FF]/40 rounded-sm overflow-hidden flex flex-col justify-between hover:border-[#0066FF] dark:border-[#00D4FF]/50 transition-colors group"
+                className="bg-white dark:bg-[#191E34] border border-slate-200 dark:border-slate-700 rounded-sm overflow-hidden flex flex-col justify-between hover:border-[#183883] dark:border-blue-500/50 transition-colors group"
               >
                 <div>
                   <div className="relative h-52 w-full bg-zinc-900 overflow-hidden">
@@ -50,7 +50,7 @@ export default function ProjectsPage() {
                       fill
                       className="object-cover filter contrast-[1.1] group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute top-3 left-3 bg-black/80 backdrop-blur-sm border border-slate-200 dark:border-[#0066FF]/40 px-2.5 py-1 rounded text-xs font-mono text-[#0066FF] dark:text-[#00D4FF]">
+                    <div className="absolute top-3 left-3 bg-black/80 backdrop-blur-sm border border-slate-200 dark:border-slate-700 px-2.5 py-1 rounded text-xs font-mono text-[#183883] dark:text-blue-400">
                       {proj.category}
                     </div>
                   </div>
@@ -60,7 +60,7 @@ export default function ProjectsPage() {
                       <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-1">
                         Client Sector: {proj.clientSector}
                       </div>
-                      <h3 className="text-lg font-bold text-[#081529] dark:text-white group-hover:text-[#0066FF] dark:text-[#00D4FF] transition-colors leading-snug">
+                      <h3 className="text-lg font-bold text-[#222222] dark:text-white group-hover:text-[#183883] dark:text-blue-400 transition-colors leading-snug">
                         {proj.title}
                       </h3>
                     </div>
@@ -80,7 +80,7 @@ export default function ProjectsPage() {
                       </div>
                     </div>
 
-                    <div className="pt-3 border-t border-slate-200 dark:border-[#0066FF]/40">
+                    <div className="pt-3 border-t border-slate-200 dark:border-slate-700">
                       <div className="text-[11px] font-mono text-emerald-400 uppercase tracking-wider mb-2">
                         Demonstrated Outcomes:
                       </div>
@@ -99,7 +99,7 @@ export default function ProjectsPage() {
                 <div className="p-6 pt-0">
                   <Link
                     href="/contact"
-                    className="w-full inline-flex items-center justify-center py-2 px-3 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 hover:text-[#081529] dark:text-white bg-zinc-800/60 hover:bg-gradient-to-r from-[#0066FF] to-[#0099FF] !text-white border border-zinc-700/80 rounded-sm transition-all"
+                    className="w-full inline-flex items-center justify-center py-2 px-3 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 hover:text-[#222222] dark:text-white bg-zinc-800/60 hover:bg-[#183883] !text-white border border-zinc-700/80 rounded-sm transition-all"
                   >
                     <span>Enquire About Similar Project</span>
                     <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
@@ -112,12 +112,12 @@ export default function ProjectsPage() {
       </section>
 
       {/* Editable Project Gallery Notice as mandated by Master Prompt */}
-      <section className="py-12 bg-white dark:bg-[#0A2D66]/35 border-t border-slate-200 dark:border-[#0066FF]/40 text-xs text-slate-500 dark:text-slate-400 font-mono">
+      <section className="py-12 bg-white dark:bg-[#191E34] border-t border-slate-200 dark:border-slate-700 text-xs text-slate-500 dark:text-slate-400 font-mono">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <div>
             PORTFOLIO NOTICE: All showcased engineering demonstrations represent authentic technical architectures.
           </div>
-          <div className="text-[#0066FF] dark:text-[#00D4FF]">
+          <div className="text-[#183883] dark:text-blue-400">
             CONTACT ENGINEERING FOR CUSTOM TEST CELL BENCHMARKING
           </div>
         </div>

@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: {
     template: "%s | WAVE ELECTROLING PVT. LTD.",
-    default: "WAVE ELECTROLING PVT. LTD. | Industrial Engineering, Machine Vision & Automation",
+    default: "WAVE ELECTROLING PVT. LTD. | Machine Vision, Robotics & Industrial Automation",
   },
   description:
     "Engineering practical solutions for industrial and agricultural challenges. Specializing in machine vision, image processing, robotics, automation, electronics, automotive inspection, and agricultural technology in Baramati, Maharashtra, India.",
@@ -45,19 +45,9 @@ export const metadata: Metadata = {
     siteName: "WAVE ELECTROLING PVT. LTD.",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "/logo.png",
-        width: 1200,
-        height: 630,
-        alt: "WAVE ELECTROLING PVT. LTD.",
-      },
-    ],
+    images: [{ url: "/logo.png", width: 1200, height: 630, alt: "WAVE ELECTROLING PVT. LTD." }],
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({
@@ -66,13 +56,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth" suppressHydrationWarning>
+    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/icon.png" />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#F5F7FA] text-[#081529] dark:bg-[#081529] dark:text-white flex flex-col min-h-screen transition-colors duration-300 selection:bg-[#0066FF] selection:text-white`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-white text-[#222222] dark:bg-[#0B1226] dark:text-slate-100 flex flex-col min-h-screen transition-colors duration-300 selection:bg-[#183883] selection:text-white`}
       >
         <ThemeProvider>
           <Header />

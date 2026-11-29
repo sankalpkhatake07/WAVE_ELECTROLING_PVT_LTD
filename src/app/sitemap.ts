@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services",
     "/products",
     "/projects",
+    "/industries",
     "/contact",
   ].map((route) => ({
     url: `${baseUrl}${route}`,

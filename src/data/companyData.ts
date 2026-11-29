@@ -63,8 +63,8 @@ export const COMPANY_INFO = {
     full: 'Flat No. 3, Swami Samarth Residential, Jalochi, Baramati, Pune – 413102, Maharashtra, India.'
   },
   email: 'waveelectrolingprivatelimited@gmail.com',
-  phone: '+91 9172919504',
-  whatsapp: '919172919504',
+  phone: '+91 98810 00000',
+  whatsapp: '919881000000',
   vision: 'To become a trusted engineering and technology solutions provider by developing innovative, intelligent and reliable automation systems for industries and agriculture.',
   mission: 'To transform engineering challenges into practical technological solutions through continuous innovation, customized development and advanced engineering.',
   commitment: 'At Wave Electroling Pvt. Ltd., we focus on transforming engineering challenges into practical technological solutions through innovation, intelligent image processing, robotics, automation, electronics and customized hardware and software development.',

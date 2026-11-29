@@ -62,15 +62,15 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="bg-[#F5F7FA] dark:bg-[#081529] min-h-screen text-[#081529] dark:text-[#081529] dark:text-white transition-colors duration-300">
+    <div className="bg-[#F5F7FA] dark:bg-[#081529] min-h-screen text-[#081529] dark:text-[#222222] dark:text-white transition-colors duration-300">
       {/* Header */}
-      <section className="py-20 bg-white dark:bg-[#0A2D66]/45 border-b border-slate-200 dark:border-[#0066FF]/40">
+      <section className="py-20 bg-white dark:bg-[#191E34] border-b border-slate-200 dark:border-slate-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#0066FF] dark:text-[#00D4FF] uppercase tracking-wider">
+            <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#183883] dark:text-blue-400 uppercase tracking-wider">
               <span>Initiate Direct Technical Communication</span>
             </div>
-            <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-[#081529] dark:text-white">
+            <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-[#222222] dark:text-white">
               Contact Our Engineering Team
             </h1>
             <p className="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -88,7 +88,7 @@ export default function ContactPage() {
             {/* Left Contact Information */}
             <div className="lg:col-span-5 space-y-8">
               <div className="space-y-4">
-                <h3 className="text-xl font-bold text-[#081529] dark:text-white">Corporate Headquarters</h3>
+                <h3 className="text-xl font-bold text-[#222222] dark:text-white">Corporate Headquarters</h3>
                 <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
                   Wave Electroling Pvt. Ltd. operates from Baramati, Pune district, serving
                   automotive, manufacturing, and agricultural clients across India.
@@ -96,9 +96,9 @@ export default function ContactPage() {
               </div>
 
               {/* Company Details Box */}
-              <div className="bg-white dark:bg-[#0A2D66]/55 border border-slate-200 dark:border-[#0066FF]/40 p-6 rounded-sm space-y-6">
+              <div className="bg-white dark:bg-[#191E34] border border-slate-200 dark:border-slate-700 p-6 rounded-sm space-y-6">
                 <div className="flex items-start space-x-3">
-                  <MapPin className="w-5 h-5 text-[#0066FF] dark:text-[#00D4FF] flex-shrink-0 mt-1" />
+                  <MapPin className="w-5 h-5 text-[#183883] dark:text-blue-400 flex-shrink-0 mt-1" />
                   <div>
                     <h4 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       Official Registered Address
@@ -112,15 +112,15 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                <div className="flex items-start space-x-3 pt-4 border-t border-slate-200 dark:border-[#0066FF]/40">
-                  <Mail className="w-5 h-5 text-[#0066FF] dark:text-[#00D4FF] flex-shrink-0 mt-0.5" />
+                <div className="flex items-start space-x-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+                  <Mail className="w-5 h-5 text-[#183883] dark:text-blue-400 flex-shrink-0 mt-0.5" />
                   <div>
                     <h4 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       Official Email
                     </h4>
                     <a
                       href={`mailto:${COMPANY_INFO.email}`}
-                      className="text-sm text-slate-700 dark:text-slate-200 hover:text-[#081529] dark:text-white transition-colors block mt-1 break-all"
+                      className="text-sm text-slate-700 dark:text-slate-200 hover:text-[#222222] dark:text-white transition-colors block mt-1 break-all"
                     >
                       {COMPANY_INFO.email}
                     </a>
@@ -128,7 +128,7 @@ export default function ContactPage() {
                 </div>
 
                 {/* WhatsApp Enquiry Button */}
-                <div className="pt-4 border-t border-slate-200 dark:border-[#0066FF]/40">
+                <div className="pt-4 border-t border-slate-200 dark:border-slate-700">
                   <a
                     href={`https://wa.me/${COMPANY_INFO.whatsapp}?text=Hello%20Wave%20Electroling,%20I%20am%20interested%20in%20discussing%20an%20engineering%20project.`}
                     target="_blank"
@@ -146,7 +146,7 @@ export default function ContactPage() {
                 <div className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   Location Map: Baramati, Maharashtra
                 </div>
-                <div className="w-full h-64 rounded-sm overflow-hidden border border-slate-200 dark:border-[#0066FF]/40 bg-zinc-900">
+                <div className="w-full h-64 rounded-sm overflow-hidden border border-slate-200 dark:border-slate-700 bg-zinc-900">
                   <iframe
                     title="Wave Electroling Location Baramati"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60645.03541460677!2d74.54228026135695!3d18.156525049363198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc37452d3a37213%3A0x6b840ebdaee43d3b!2sBaramati%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
@@ -162,8 +162,8 @@ export default function ContactPage() {
             </div>
 
             {/* Right Contact Form */}
-            <div className="lg:col-span-7 bg-white dark:bg-[#0A2D66]/55 border border-slate-200 dark:border-[#0066FF]/40 p-8 sm:p-10 rounded-sm">
-              <h3 className="text-2xl font-bold text-[#081529] dark:text-white mb-2">Project Enquiry Form</h3>
+            <div className="lg:col-span-7 bg-white dark:bg-[#191E34] border border-slate-200 dark:border-slate-700 p-8 sm:p-10 rounded-sm">
+              <h3 className="text-2xl font-bold text-[#222222] dark:text-white mb-2">Project Enquiry Form</h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mb-8">
                 Submit your engineering specifications. Our technical engineering division will respond within 24 business hours.
               </p>
@@ -203,7 +203,7 @@ export default function ContactPage() {
                       value={formData.fullName}
                       onChange={handleChange}
                       placeholder="e.g. Rajesh Patil"
-                      className="w-full bg-[#F5F7FA] dark:bg-[#081529]/80 border border-slate-200 dark:border-[#0066FF]/40 focus:border-[#0066FF] dark:border-[#00D4FF] rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
+                      className="w-full bg-[#F2F3F5] dark:bg-[#111936] border border-slate-200 dark:border-slate-700 focus:border-[#183883] dark:border-blue-500 rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
                     />
                   </div>
 
@@ -218,7 +218,7 @@ export default function ContactPage() {
                       value={formData.companyName}
                       onChange={handleChange}
                       placeholder="e.g. Precision Auto Components Ltd."
-                      className="w-full bg-[#F5F7FA] dark:bg-[#081529]/80 border border-slate-200 dark:border-[#0066FF]/40 focus:border-[#0066FF] dark:border-[#00D4FF] rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
+                      className="w-full bg-[#F2F3F5] dark:bg-[#111936] border border-slate-200 dark:border-slate-700 focus:border-[#183883] dark:border-blue-500 rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -235,7 +235,7 @@ export default function ContactPage() {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="name@company.com"
-                      className="w-full bg-[#F5F7FA] dark:bg-[#081529]/80 border border-slate-200 dark:border-[#0066FF]/40 focus:border-[#0066FF] dark:border-[#00D4FF] rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
+                      className="w-full bg-[#F2F3F5] dark:bg-[#111936] border border-slate-200 dark:border-slate-700 focus:border-[#183883] dark:border-blue-500 rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
                     />
                   </div>
 
@@ -250,7 +250,7 @@ export default function ContactPage() {
                       value={formData.phoneNumber}
                       onChange={handleChange}
                       placeholder="+91 98765 43210"
-                      className="w-full bg-[#F5F7FA] dark:bg-[#081529]/80 border border-slate-200 dark:border-[#0066FF]/40 focus:border-[#0066FF] dark:border-[#00D4FF] rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
+                      className="w-full bg-[#F2F3F5] dark:bg-[#111936] border border-slate-200 dark:border-slate-700 focus:border-[#183883] dark:border-blue-500 rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -263,7 +263,7 @@ export default function ContactPage() {
                     name="serviceInterestedIn"
                     value={formData.serviceInterestedIn}
                     onChange={handleChange}
-                    className="w-full bg-[#F5F7FA] dark:bg-[#081529]/80 border border-slate-200 dark:border-[#0066FF]/40 focus:border-[#0066FF] dark:border-[#00D4FF] rounded px-3.5 py-2.5 text-sm text-zinc-100 focus:outline-none transition-colors"
+                    className="w-full bg-[#F2F3F5] dark:bg-[#111936] border border-slate-200 dark:border-slate-700 focus:border-[#183883] dark:border-blue-500 rounded px-3.5 py-2.5 text-sm text-zinc-100 focus:outline-none transition-colors"
                   >
                     {DIVISIONS.map((d) => (
                       <option key={d.id} value={d.title}>
@@ -296,7 +296,7 @@ export default function ContactPage() {
                     value={formData.projectRequirements}
                     onChange={handleChange}
                     placeholder="Describe your cycle time requirements, part material, inspection criteria, line speed, or machine specifications..."
-                    className="w-full bg-[#F5F7FA] dark:bg-[#081529]/80 border border-slate-200 dark:border-[#0066FF]/40 focus:border-[#0066FF] dark:border-[#00D4FF] rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
+                    className="w-full bg-[#F2F3F5] dark:bg-[#111936] border border-slate-200 dark:border-slate-700 focus:border-[#183883] dark:border-blue-500 rounded px-3.5 py-2.5 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none transition-colors"
                   />
                 </div>
 
@@ -304,7 +304,7 @@ export default function ContactPage() {
                   <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className="w-full inline-flex items-center justify-center px-6 py-4 text-xs font-semibold uppercase tracking-wider text-[#081529] dark:text-white bg-gradient-to-r from-[#0066FF] to-[#0099FF] !text-white hover:from-[#0052CC] hover:to-[#0077CC] disabled:bg-zinc-700 rounded-sm transition-all shadow-md group"
+                    className="w-full inline-flex items-center justify-center px-6 py-4 text-xs font-semibold uppercase tracking-wider text-[#222222] dark:text-white bg-[#183883] !text-white hover:bg-[#122b66] disabled:bg-zinc-700 rounded-sm transition-all shadow-md group"
                   >
                     <span>{status === "submitting" ? "Transmitting..." : "Send Enquiry"}</span>
                     <Send className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
