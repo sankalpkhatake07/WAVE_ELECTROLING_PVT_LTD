@@ -13,15 +13,15 @@ export const metadata: Metadata = {
 
 export default function IndustriesPage() {
   return (
-    <div className="bg-[#F2F3F5] dark:bg-[#0B1226] min-h-screen text-[#222222] dark:text-slate-100 transition-colors duration-300">
+    <div className="bg-[#F5F7FA] dark:bg-[#081529] min-h-screen text-[#222222] dark:text-slate-100 transition-colors duration-300">
       {/* Header Banner */}
-      <section className="py-20 bg-white dark:bg-[#191E34] border-b border-slate-200 dark:border-slate-800">
+      <section className="py-20 bg-white dark:bg-[#0A2D66]/45 glass-panel border-b border-slate-200 dark:border-[#0A2D66]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#183883] dark:text-blue-400 uppercase tracking-wider font-bold">
+            <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#0066FF] dark:text-[#00D4FF] uppercase tracking-wider font-bold">
               <span>Sector Specialization</span>
             </div>
-            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#222222] dark:text-white">
+            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#081529] dark:text-white">
               Industries We Serve
             </h1>
             <div className="semi-divider" />
@@ -34,20 +34,20 @@ export default function IndustriesPage() {
       </section>
 
       {/* Industries Grid */}
-      <section className="py-20 border-b border-slate-200 dark:border-slate-800">
+      <section className="py-20 border-b border-slate-200 dark:border-[#0A2D66]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
             {INDUSTRIES.map((ind, i) => (
               <div
                 key={i}
-                className="bg-white dark:bg-[#191E34] border border-slate-200 dark:border-slate-700 hover:border-[#183883] rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col justify-between"
+                className="bg-white dark:bg-[#0A2D66]/45 glass-panel border border-slate-200 dark:border-[#0066FF]/40 hover:border-[#183883] rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col justify-between"
               >
                 <div>
                   <div className="relative h-52 w-full bg-slate-100 dark:bg-slate-900">
                     <Image src={ind.image} alt={ind.title} fill className="object-cover" />
                   </div>
                   <div className="p-6 space-y-2">
-                    <h2 className="text-xl font-bold text-[#222222] dark:text-white">
+                    <h2 className="text-xl font-bold text-[#081529] dark:text-white">
                       {ind.title}
                     </h2>
                     <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -58,7 +58,7 @@ export default function IndustriesPage() {
                 <div className="px-6 pb-6">
                   <Link
                     href="/contact"
-                    className="inline-flex items-center text-xs font-bold uppercase tracking-wider text-[#183883] dark:text-blue-400 hover:underline"
+                    className="inline-flex items-center text-xs font-bold uppercase tracking-wider text-[#0066FF] dark:text-[#00D4FF] hover:underline"
                   >
                     <span>Discuss Sector Solution</span>
                     <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
@@ -71,7 +71,7 @@ export default function IndustriesPage() {
       </section>
 
       {/* See Beyond the Surface — Machine Vision Showcase */}
-      <section className="py-20 bg-[#191E34] text-white">
+      <section className="py-20 bg-[#061021] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12 space-y-2">
             <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-[0.18em] text-blue-400">
@@ -117,7 +117,7 @@ export default function IndustriesPage() {
             ].map((item, idx) => (
               <div
                 key={idx}
-                className="bg-[#212742] border border-slate-700 hover:border-blue-500 p-6 rounded-sm transition-colors"
+                className="bg-[#0A2D66]/45 glass-panel border border-slate-700 hover:border-blue-500 p-6 rounded-2xl transition-colors"
               >
                 <h3 className="text-base font-bold text-white mb-2">{item.title}</h3>
                 <p className="text-xs text-slate-300 leading-relaxed">{item.desc}</p>

@@ -2,12 +2,12 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --semi-blue: #183883;
-  --semi-dark: #191e34;
-  --semi-light: #f2f3f5;
-  --semi-red: #d2281c;
-  --semi-muted: #848484;
-  --agri-green: #22c55e;
+  --navy-deep: #081529;
+  --navy-dark: #0a2d66;
+  --electric-blue: #0066ff;
+  --cyan-glow: #00d4ff;
+  --light-gray: #f5f7fa;
+  --accent-green: #22c55e;
 }
 
 @theme inline {
@@ -22,37 +22,78 @@ html {
 }
 
 body {
-  font-family: var(--font-geist-sans), "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   overflow-x: hidden;
 }
 
-/* Clean corporate section underline accent */
+/* Section divider accent */
 .semi-divider {
-  width: 56px;
+  width: 64px;
   height: 3px;
-  background-color: #183883;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #0066ff 0%, #00d4ff 100%);
 }
 
-.dark .semi-divider {
-  background-color: #3b82f6;
+/* High-tech circuit grid overlays */
+.circuit-bg {
+  background-image:
+    radial-gradient(circle at 15% 45%, rgba(0, 102, 255, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 85% 25%, rgba(0, 212, 255, 0.1) 0%, transparent 40%),
+    linear-gradient(to right, rgba(0, 212, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 212, 255, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
 }
 
-/* Smooth single-line Right-to-Left Marquee for Core Divisions */
-@keyframes marquee-rtl {
-  0% {
-    transform: translateX(0%);
+.circuit-bg-light {
+  background-image:
+    radial-gradient(circle at 15% 45%, rgba(0, 102, 255, 0.06) 0%, transparent 45%),
+    linear-gradient(to right, rgba(10, 45, 102, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 45, 102, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 44px 44px, 44px 44px;
+}
+
+/* Glassmorphism & Electric Blue Glow utilities */
+.glass-panel {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hover-glow-blue {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.3s ease;
+}
+
+.hover-glow-blue:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px -6px rgba(0, 102, 255, 0.22);
+}
+
+.dark .hover-glow-blue:hover {
+  box-shadow: 0 0 28px rgba(0, 212, 255, 0.28), 0 10px 30px rgba(8, 21, 41, 0.55);
+}
+
+.home-carousel-viewport {
+  scrollbar-width: none;
+}
+
+.home-carousel-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.home-carousel-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+@media (min-width: 640px) {
+  .home-carousel-slide {
+    flex-basis: calc((100% - 1.75rem) / 2);
   }
-  100% {
-    transform: translateX(-50%);
+}
+
+@media (min-width: 1024px) {
+  .home-carousel-slide {
+    flex-basis: calc((100% - 3.5rem) / 3);
   }
-}
-
-.animate-marquee-rtl {
-  display: flex;
-  width: max-content;
-  animation: marquee-rtl 36s linear infinite;
-}
-
-.animate-marquee-rtl:hover {
-  animation-play-state: paused;
 }
